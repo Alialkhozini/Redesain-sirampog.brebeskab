@@ -1,0 +1,33 @@
+{
+  "name": "web-kecamatan-sirampog",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.7.2",
+    "@popperjs/core": "^2.11.8",
+    "axios": "^1.7.9",
+    "bootstrap": "5.3.3",
+    "chart.js": "^4.4.7",
+    "datatables.net": "2.3.2",
+    "datatables.net-bs5": "^2.3.2",
+    "jquery": "3.7.1",
+    "jquery-migrate": "3.5.2",
+    "leaflet": "1.9.4",
+    "leaflet.awesome-markers": "2.0.0",
+    "nuxt": "^3.15.0",
+    "slick-carousel": "^1.8.1",
+    "vue": "^3.5.0",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/jquery": "^3.5.32",
+    "@types/leaflet": "^1.9.16"
+  }
+}

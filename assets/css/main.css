@@ -1,0 +1,186 @@
+:root {
+  --gov-primary: #0f4c5c;
+  --gov-primary-dark: #09323d;
+  --gov-secondary: #1b7f79;
+  --gov-accent: #e09f3e;
+  --gov-surface: #f4f7f9;
+  --gov-text: #1e293b;
+  --gov-muted: #64748b;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--gov-text);
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Top Utility Bar */
+.top-utility-bar {
+  background-color: var(--gov-primary-dark);
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.8125rem;
+}
+
+/* Navbar */
+.gov-navbar {
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(15, 76, 92, 0.08);
+}
+
+.gov-navbar .nav-link {
+  color: var(--gov-text);
+  font-weight: 500;
+  font-size: 0.925rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.gov-navbar .nav-link:hover,
+.gov-navbar .nav-link.active {
+  color: var(--gov-primary);
+  background-color: rgba(15, 76, 92, 0.07);
+}
+
+.gov-navbar .dropdown-menu {
+  border: 1px solid rgba(15, 76, 92, 0.1);
+  border-radius: 0.75rem;
+  box-shadow: 0 12px 28px rgba(15, 76, 92, 0.12);
+  padding: 0.5rem;
+  min-width: 240px;
+}
+
+.gov-navbar .dropdown-item {
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  padding: 0.5rem 0.85rem;
+  color: var(--gov-text);
+}
+
+.gov-navbar .dropdown-item:hover {
+  background-color: rgba(15, 76, 92, 0.08);
+  color: var(--gov-primary);
+}
+
+.brand-logo-img {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, var(--gov-primary-dark) 0%, var(--gov-primary) 55%, var(--gov-secondary) 100%);
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 85% 20%, rgba(224, 159, 62, 0.18) 0%, transparent 45%),
+    radial-gradient(circle at 10% 90%, rgba(255, 255, 255, 0.08) 0%, transparent 40%);
+  pointer-events: none;
+}
+
+.hero-badge {
+  background-color: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  white-space: normal;
+  max-width: 100%;
+}
+
+/* Quick Access Cards */
+.quick-service-card {
+  border: 1px solid rgba(15, 76, 92, 0.08);
+  border-radius: 1rem;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  background: #ffffff;
+}
+
+.quick-service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(15, 76, 92, 0.1);
+  border-color: var(--gov-secondary);
+}
+
+.service-icon-box {
+  width: 52px;
+  height: 52px;
+  border-radius: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  background-color: rgba(15, 76, 92, 0.08);
+  color: var(--gov-primary);
+}
+
+.section-surface {
+  background-color: var(--gov-surface);
+}
+
+.section-title-bar {
+  width: 48px;
+  height: 4px;
+  border-radius: 2px;
+  background-color: var(--gov-accent);
+}
+
+/* Slick Custom Arrows & Dots */
+.slick-slide {
+  padding: 0 10px;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  color: var(--gov-primary) !important;
+  font-size: 24px !important;
+}
+
+.slick-dots li.slick-active button:before {
+  color: var(--gov-primary) !important;
+}
+
+/* Leaflet Map Container */
+.sirampog-map {
+  height: 440px;
+  width: 100%;
+  border-radius: 1rem;
+  z-index: 1;
+}
+
+/* Stat Card */
+.stat-pill {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 0.85rem;
+}
+
+/* Footer */
+.gov-footer {
+  background-color: var(--gov-primary-dark);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.gov-footer a {
+  color: rgba(255, 255, 255, 0.78);
+  text-decoration: none;
+}
+
+.gov-footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
